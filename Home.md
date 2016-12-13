@@ -11,3 +11,9 @@ An accessible REDIS instance
   * gh-presence service
   * gh-messaging service
 
+
+# Messaging
+
+  * Telegram
+  * Push Bullet
+  * Basic email
