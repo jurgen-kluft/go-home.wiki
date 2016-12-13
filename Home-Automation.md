@@ -1,3 +1,4 @@
+``
 # Pseudo Logic
 
 time_of_day = home.datetime.timeofday;
@@ -24,3 +25,5 @@ IF (family_past == ABSENT) && (family_now == ABSENT) {
       home.Lights.TurnOnIn(10_seconds, "Bedroom");
    }
 }
+
+``
