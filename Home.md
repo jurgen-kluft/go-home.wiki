@@ -8,6 +8,10 @@ We will use Pub/Sub and Channels to communicate between the different processes 
 For example a HUE channel to communicate GET/SET hue lights or a PRESENCE channel that
 will report a list of names and their status (PRESENT or ABSENT).
 
+The main reason to use REDIS is because it is easier to test and debug the micro services 
+as well as being easy to extend.
+
+
 # Process overview
 
 * gh-home (supervisor)
