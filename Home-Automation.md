@@ -1,8 +1,8 @@
     # Pseudo Logic
     
     time_of_day = home.datetime.timeofday; 
-    // LIGHT     = SUNRISE - SUNSET
-    // DARK      = SUNSET - SUNRISE
+    // LIGHT     = home.datetime.Within(SUNRISE, SUNSET)
+    // DARK      = !LIGHT
     // BREAKFAST =  7:00 -  9:30
     // MORNING   =  6:00 - 12:00
     // NOON      = 12:00 - 13:00
