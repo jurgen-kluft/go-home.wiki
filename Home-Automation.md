@@ -29,7 +29,6 @@
     } else IF (family == PRESENT) {
        IF (time_of_day == LUNCH) {
           home.Lights.TurnOnIn(10_seconds, "Kitchen");
-          home.Lights.TurnOnIn(10_seconds, "Living Room");
        }
     } else IF (time_of_day == EVENING) {
        IF (mumdad == PRESENT) {
