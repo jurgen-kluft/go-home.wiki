@@ -1,7 +1,10 @@
-Required:
+# Required
+
 An accessible REDIS instance
 
-Process overview
+
+# Process overview
+
 * gh-home (supervisor)
   * gh-hue service
   * gh-wemo service
